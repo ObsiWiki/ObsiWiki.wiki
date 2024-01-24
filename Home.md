@@ -11,10 +11,10 @@ Welcome to the obsidian_git_experiment wiki!
 
 
 
-[[2|1]]
+[[1|2]]
 
 
 
-[[b|a]]
+[[a|b]]
 
 zzzz
