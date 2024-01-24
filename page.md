@@ -1,4 +1,4 @@
 
 This is content.
 
-![[dodo.png]]
+[[dodo.png]]
