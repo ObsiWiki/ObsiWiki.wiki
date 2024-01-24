@@ -6,4 +6,4 @@ Welcome to the obsidian_git_experiment wiki!
 This is a wiki link to a [[page]] .
 
 
-This is a wiki link to the same page, but displaying an alias [[page|page_alias]].
+This is a wiki link to the same page, but displaying an alias [[page_alias|page]].
