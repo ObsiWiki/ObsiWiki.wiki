@@ -4,7 +4,7 @@ Welcome to the obsidian_git_experiment wiki!
 
 This is a wiki link to a [[page]] .
 
-This is a wiki link to the same page, but displaying a different link text [[page|custom display text]].
+This is a wiki link to the same page, but displaying a different link text [[custom display text|page]].
 
 On local obsidian:
 [[Screenshot from 2024-01-24 06-33-39.png]]
