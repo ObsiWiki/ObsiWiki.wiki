@@ -6,15 +6,15 @@ Welcome to the obsidian_git_experiment wiki!
 
 
 
-[[borb.png]]
+![[borb.png]]
 
 
 
 
-[[2|1]]
+[[1|2]]
 
 
 
-[[b|a]]
+[[a|b]]
 
 zzzz
