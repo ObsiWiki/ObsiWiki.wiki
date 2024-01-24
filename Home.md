@@ -1,20 +1,9 @@
 Welcome to the obsidian_git_experiment wiki!
 
-# Obsidian vault git experiment
-
-# Markdown
-
-
 
 [[borb.png]]
 
+This is a wiki link to a [[page]] .
 
 
-
-[[2|1]]
-
-
-
-[[b|a]]
-
-zzzz
+This is a wiki link to the same page, but displaying an alias [[page|page_alias]].
