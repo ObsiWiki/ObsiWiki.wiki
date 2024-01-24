@@ -1,9 +1,10 @@
 Welcome to the obsidian_git_experiment wiki!
-
-
-[[borb.png]]
-
+![[borb.png]]
 This is a wiki link to a [[page]] .
 
+This is a wiki link to the same page, but displaying an alias [[page|page_alias]].
 
-This is a wiki link to the same page, but displaying an alias [[page_alias|page]].
+On local obsidian:
+![[Screenshot from 2024-01-24 06-33-39.png]]
+
+![[Screenshot from 2024-01-24 06-34-14.png]]
