@@ -13,8 +13,8 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "page.md",
-                "mode": "source",
+                "file": "Home.md",
+                "mode": "preview",
                 "source": true
               }
             }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "page.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "page.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "page.md"
+                "file": "Home.md"
               }
             }
           }
@@ -148,14 +148,14 @@
   },
   "active": "b9cdda79343bb26d",
   "lastOpenFiles": [
+    "page.md",
+    "commit-push.sh",
     "add-commit.sh",
     "commit-push.sh~",
     "dodo.png",
     "Home.md",
     "post-commit",
-    "page.md",
     "Screenshot from 2024-01-24 06-33-39.png",
-    "commit-push.sh",
     "bash-script.sh",
     "Screenshot from 2024-01-24 06-34-14.png"
   ]

@@ -10,3 +10,7 @@ On local obsidian:
 ![[Screenshot from 2024-01-24 06-33-39.png]]
 
 ![[Screenshot from 2024-01-24 06-34-14.png]]
+
+
+aa
+a
